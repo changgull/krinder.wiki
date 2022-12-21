@@ -1,0 +1,1 @@
+![Krinder class diagram](https://www.changgull.dev/wp-content/uploads/2022/12/image.png)
